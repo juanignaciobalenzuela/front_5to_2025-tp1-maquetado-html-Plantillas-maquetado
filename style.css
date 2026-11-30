@@ -24,9 +24,18 @@ body {
   display: flex;
   align-items: flex-end;
 }
-.caja1 { width: 6.5rem;  height: 1.8rem; background: #f98866; }
-.caja2 { width: 15.5rem; height: 1.8rem; background: #e4e4e4; }
-.caja3 { width: 15.5rem; height: 1.8rem; background: #d9d8d6; }
+.caja1 {
+   width: 6.5rem;  height: 1.8rem; background: #f98866; 
+  
+}
+
+.caja2 {
+   width: 15.5rem; height: 1.8rem; background: white; 
+  }
+
+.caja3 { 
+  width: 15.5rem; height: 1.8rem; background: #d9d8d6; 
+}
 
 .barra2 {
   height: 3.75rem;
@@ -35,12 +44,15 @@ body {
   align-items: center;
   padding: 0 1.25rem;
 }
+
 .boton1, .boton2, .boton3, .boton4 {
   width: 1.5rem;
   height: 1.5rem;
   background: #cccbc9;
 }
-.boton1, .boton3 { margin-right: 1rem; }
+.boton1, .boton3 {
+   margin-right: 1rem; 
+  }
 .direccion {
   flex: 1;
   height: 1.5rem;
@@ -70,12 +82,18 @@ body {
   flex-direction: column;
   justify-content: space-between;
 }
-.bloque1 .titulo { width: 16rem; height: 1.8rem; background: #ffb85c; }
+.bloque1 .titulo { 
+  width: 16rem; height: 1.8rem; background: #ffb85c;
+ }
 .bloque1 .linea1,
 .bloque1 .linea2,
 .bloque1 .linea3,
-.bloque1 .linea4 { height: 0.75rem; background: #fff; }
-.bloque1 .linea4 { width: 16rem; }
+.bloque1 .linea4 { 
+  height: 0.75rem; background: white;
+ }
+.bloque1 .linea4 {
+   width: 16rem;
+   }
 
 .bloque2 .contenido {
   display: flex;
@@ -98,15 +116,27 @@ body {
   margin-top: 1.31rem;
   margin-left: 3rem;
 }
-.azul { background: #c5ecef; }
+.azul { 
+  background: #c5ecef; 
+}
 .azul .arriba,
-.azul .centro { background: #a9dfe2; }
-.rojo { background: #ff9978; }
+.azul .centro {
+   background: #a9dfe2;
+   }
+.rojo {
+   background: #ff9978; 
+  }
 .rojo .arriba,
-.rojo .centro { background: #f58360; }
-.amarillo { background: #fed680; }
+.rojo .centro { 
+  background: #f58360;
+ }
+.amarillo { 
+  background: #fed680; 
+}
 .amarillo .arriba,
-.amarillo .centro { background: #ffc76d; }
+.amarillo .centro {
+   background: #ffc76d;
+   }
 
 .bloque3 {
   height: 8.87rem;
@@ -116,10 +146,20 @@ body {
   display: flex;
   padding-top: 1.62rem;
 }
-.columna1, .columna2, .columna3 { width: 11.7rem; }
-.columna1, .columna2 { margin-right: 9.87rem; }
-.bloque3 .titulo { height: 1.31rem; background: #cccbc9; margin-bottom: 1.18rem; }
+.columna1, .columna2, .columna3 { 
+  width: 11.7rem;
+ }
+.columna1, .columna2 { 
+  margin-right: 9.87rem;
+ }
+.bloque3 .titulo { 
+  height: 1.31rem; background: #cccbc9; margin-bottom: 1.18rem; 
+}
 .bloque3 .linea1,
 .bloque3 .linea2,
-.bloque3 .linea3 { height: 0.5rem; background: #fff; margin-bottom: 0.81rem; }
-.bloque3 .linea3 { width: 6.1rem; margin-left: auto; margin-right: auto; }
+.bloque3 .linea3 {
+   height: 0.5rem; background: #fff; margin-bottom: 0.81rem; 
+  }
+.bloque3 .linea3 {
+   width: 6.1rem; margin-left: auto; margin-right: auto;
+   }
